@@ -1,21 +1,18 @@
 Pod::Spec.new do |mqttc|
 	mqttc.name         = "MQTTClient"
-	mqttc.version      = "0.15.2"
-	mqttc.summary      = "iOS, macOS and tvOS native ObjectiveC MQTT Client Framework"
+	mqttc.version      = "0.15.3-fixed"
+	mqttc.summary      = "iOS native ObjectiveC MQTT Client Framework"
 	mqttc.homepage     = "https://github.com/novastone-media/MQTT-Client-Framework"
 	mqttc.license      = { :type => "EPLv1", :file => "LICENSE" }
 	mqttc.author       = { "novastonemedia" => "ios@novastonemedia.com" }
 	mqttc.source       = {
-		:git => "https://github.com/novastone-media/MQTT-Client-Framework.git",
-		:tag => "0.15.2",
+		:git => "https://github.com/thridparty-cloud2/MQTT-Client-Framework.git",
+		:tag => "0.15.3-fixed",
 		:submodules => true
 	}
 
 	mqttc.requires_arc = true
-	mqttc.platform = :ios, "6.1", :osx, "10.10", :tvos, "9.0"
-	mqttc.ios.deployment_target = "6.1"
-	mqttc.osx.deployment_target = "10.10"
-	mqttc.tvos.deployment_target = "9.0"
+	mqttc.ios.deployment_target = "12.0"
 	mqttc.default_subspec = 'Core'
 
 	mqttc.subspec 'Core' do |core|
